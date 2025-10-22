@@ -20,6 +20,8 @@ if num<=1:
 else:
     for i in range(2,num):
         if num%i==0:
+
+
             isPrime = False
 
 # if isprime:
